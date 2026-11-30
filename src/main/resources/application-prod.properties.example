@@ -1,0 +1,4 @@
+spring.datasource.url=jdbc:postgresql://HOTE:5432/demo
+spring.datasource.username=UTILISATEUR
+spring.datasource.password=A_RENSEIGNER
+spring.jpa.hibernate.ddl-auto=validate
