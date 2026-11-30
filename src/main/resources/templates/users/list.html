@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+ <meta charset="UTF-8">
+ <title>Utilisateurs</title>
+</head>
+<body>
+<h1>Utilisateurs</h1>
+<p th:if="${erreur}" th:text="${erreur}" style="color: red"></p>
+<table border="1">
+ <tr><th>Nom</th><th>Email</th><th></th></tr>
+ <tr th:each="u : ${users}">
+ <td th:text="${u.nom}">Nom</td>
+ <td th:text="${u.email}">Email</td>
+ <td>
+ <form th:action="@{/users/{id}/delete(id=${u.id})}" method="post">
+ <button type="submit">Supprimer</button>
+ </form>
+ </td>
+ </tr>
+</table>
+<h2>Ajouter un utilisateur</h2>
+<form th:action="@{/users}" method="post">
+ <input name="nom" placeholder="Nom" required>
+ <input name="em>ail" placeholder="Email" required>
+ <button type="submit">Créer</button>
+</form>
+</body>
+</html>
