@@ -1,5 +1,7 @@
+/**
+* Utilisateur de l'application : un nom et un email unique.
+*/
 package com.example.demo.entity;
-
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
